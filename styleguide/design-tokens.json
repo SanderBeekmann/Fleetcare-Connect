@@ -1,0 +1,137 @@
+{
+  "brand": {
+    "name": "FleetCare Connect",
+    "description": "SaaS voor Light Electric Vehicles"
+  },
+  "colors": {
+    "primary": {
+      "50": "#E6F4FF",
+      "100": "#BAE0FF",
+      "200": "#7CC4FA",
+      "300": "#47A9F5",
+      "400": "#2196F3",
+      "500": "#0D7DE8",
+      "600": "#0066CC",
+      "700": "#004C99",
+      "800": "#003366",
+      "900": "#001A33"
+    },
+    "neutral": {
+      "0": "#FFFFFF",
+      "50": "#F8FAFC",
+      "100": "#F1F5F9",
+      "200": "#E2E8F0",
+      "300": "#CBD5E1",
+      "400": "#94A3B8",
+      "500": "#64748B",
+      "600": "#475569",
+      "700": "#334155",
+      "800": "#1E293B",
+      "900": "#0F172A"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#0D7DE8"
+    },
+    "surface": {
+      "default": "#FFFFFF",
+      "subtle": "#F8FAFC",
+      "muted": "#F1F5F9",
+      "overlay": "rgba(15, 23, 42, 0.5)"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": "'Plus Jakarta Sans', system-ui, sans-serif",
+      "display": "'Exo 2', 'Plus Jakarta Sans', system-ui, sans-serif",
+      "cardTitle": "'Plus Jakarta Sans', system-ui, sans-serif",
+      "mono": "'JetBrains Mono', 'Geist Mono', monospace"
+    },
+    "fontSize": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem",
+      "5xl": "3rem",
+      "6xl": "3.75rem",
+      "7xl": "4.5rem"
+    },
+    "fontWeight": {
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700",
+      "extrabold": "800"
+    },
+    "lineHeight": {
+      "tight": "1.25",
+      "snug": "1.375",
+      "normal": "1.5",
+      "relaxed": "1.625",
+      "loose": "2"
+    },
+    "letterSpacing": {
+      "tighter": "-0.05em",
+      "tight": "-0.025em",
+      "normal": "0",
+      "wide": "0.025em",
+      "wider": "0.05em",
+      "display": "0.02em"
+    },
+    "displayHeading": {
+      "letterSpacing": "0.02em",
+      "lineHeight": "1.35"
+    }
+  },
+  "spacing": {
+    "0": "0",
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "5": "1.25rem",
+    "6": "1.5rem",
+    "8": "2rem",
+    "10": "2.5rem",
+    "12": "3rem",
+    "16": "4rem",
+    "20": "5rem",
+    "24": "6rem",
+    "32": "8rem"
+  },
+  "borderRadius": {
+    "none": "0",
+    "sm": "0.375rem",
+    "md": "0.5rem",
+    "lg": "0.75rem",
+    "xl": "1rem",
+    "2xl": "1.5rem",
+    "full": "9999px"
+  },
+  "shadow": {
+    "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+    "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+    "xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+    "primary": "0 4px 14px 0 rgba(13, 125, 232, 0.39)"
+  },
+  "breakpoints": {
+    "xs": "375px",
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px"
+  },
+  "transition": {
+    "fast": "150ms ease",
+    "normal": "250ms ease",
+    "slow": "350ms ease"
+  }
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FleetCare Connect – Stijlgids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="styleguide.css">
+</head>
+<body class="sg-body">
+  <!-- Navigation (voorbeeld component) -->
+  <nav class="sg-nav">
+    <div class="sg-container sg-nav-inner">
+      <a href="#" class="sg-nav-brand">FleetCare Connect</a>
+      <ul class="sg-nav-links">
+        <li><a href="#kleuren" class="sg-nav-link">Kleuren</a></li>
+        <li><a href="#typografie" class="sg-nav-link">Typografie</a></li>
+        <li><a href="#buttons" class="sg-nav-link">Buttons</a></li>
+        <li><a href="#cards" class="sg-nav-link">Cards</a></li>
+        <li><a href="#forms" class="sg-nav-link">Forms</a></li>
+        <li><a href="#bento" class="sg-nav-link">Bento</a></li>
+        <li><a href="#breakpoints" class="sg-nav-link">Breakpoints</a></li>
+      </ul>
+      <div class="sg-nav-actions">
+        <a href="#" class="sg-btn sg-btn-outline sg-btn-sm">Inloggen</a>
+        <a href="#" class="sg-btn sg-btn-primary sg-btn-sm">Start gratis</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="sg-hero">
+    <div class="sg-container">
+      <h1 class="sg-hero-title">FleetCare Connect<br>Stijlgids</h1>
+      <p class="sg-hero-desc">Designsystem voor de SaaS-applicatie voor Light Electric Vehicles. Gebaseerd op CSS custom properties voor eenvoudige aanpassing.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Kleuren -->
+    <section class="sg-section" id="kleuren">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Kleurenpalet</h2>
+        <p class="sg-section-desc">Helderblauw als primaire kleur, met neutrale en semantische varianten. Alle kleuren zijn beschikbaar als CSS-variabelen (bv. <code>var(--color-primary-500)</code>).</p>
+
+        <h3 style="font-size: var(--text-lg); font-weight: var(--font-semibold); margin: 0 0 var(--space-4); color: var(--color-neutral-800);">Primary (Helderblauw)</h3>
+        <div class="sg-swatches">
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-primary-50);"></div>
+            <div class="sg-swatch-label">--color-primary-50</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-primary-100);"></div>
+            <div class="sg-swatch-label">--color-primary-100</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-primary-300);"></div>
+            <div class="sg-swatch-label">--color-primary-300</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-primary-500);"></div>
+            <div class="sg-swatch-label">--color-primary-500</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-primary-700);"></div>
+            <div class="sg-swatch-label">--color-primary-700</div>
+          </div>
+        </div>
+
+        <h3 style="font-size: var(--text-lg); font-weight: var(--font-semibold); margin: var(--space-8) 0 var(--space-4); color: var(--color-neutral-800);">Semantisch</h3>
+        <div class="sg-swatches">
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-success);"></div>
+            <div class="sg-swatch-label">--color-success</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-warning);"></div>
+            <div class="sg-swatch-label">--color-warning</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-error);"></div>
+            <div class="sg-swatch-label">--color-error</div>
+          </div>
+          <div class="sg-swatch">
+            <div class="sg-swatch-color" style="background: var(--color-info);"></div>
+            <div class="sg-swatch-label">--color-info</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Typografie -->
+    <section class="sg-section" id="typografie">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Typografie</h2>
+        <p class="sg-section-desc">Modern en uitdagend: Exo 2 voor display/headings, Plus Jakarta Sans voor body. Alle maten en gewichten via CSS-variabelen.</p>
+
+        <div class="sg-type-sample">
+          <div class="sg-type-label">Display – font-display, 4xl, bold</div>
+          <p class="sg-type-text" style="font-family: var(--font-display); font-size: var(--text-4xl); font-weight: var(--font-bold); color: var(--color-neutral-900);">Light Electric Vehicles</p>
+        </div>
+        <div class="sg-type-sample">
+          <div class="sg-type-label">Heading – 2xl, semibold</div>
+          <p class="sg-type-text" style="font-size: var(--text-2xl); font-weight: var(--font-semibold); color: var(--color-neutral-900);">Beheer je vloot eenvoudig</p>
+        </div>
+        <div class="sg-type-sample">
+          <div class="sg-type-label">Body – base, normal</div>
+          <p class="sg-type-text" style="font-size: var(--text-base); color: var(--color-neutral-700);">FleetCare Connect is de SaaS-oplossing voor onderhoud, laadstatus en inzichten van je light electric vehicles.</p>
+        </div>
+        <div class="sg-type-sample">
+          <div class="sg-type-label">Small – sm, medium</div>
+          <p class="sg-type-text" style="font-size: var(--text-sm); font-weight: var(--font-medium); color: var(--color-neutral-600);">Labels, captions en secundaire tekst</p>
+        </div>
+        <div class="sg-type-sample">
+          <div class="sg-type-label">Mono – code</div>
+          <p class="sg-type-text" style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--color-neutral-700);">var(--color-primary-500)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section class="sg-section" id="buttons">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Buttons</h2>
+        <p class="sg-section-desc">Primair, secundair, outline, ghost en danger. Drie formaten: sm, md, lg.</p>
+
+        <h3 style="font-size: var(--text-lg); font-weight: var(--font-semibold); margin: 0 0 var(--space-4); color: var(--color-neutral-800);">Varianten (md)</h3>
+        <div class="sg-btn-group" style="margin-bottom: var(--space-8);">
+          <button type="button" class="sg-btn sg-btn-primary sg-btn-md">Primair</button>
+          <button type="button" class="sg-btn sg-btn-secondary sg-btn-md">Secundair</button>
+          <button type="button" class="sg-btn sg-btn-outline sg-btn-md">Outline</button>
+          <button type="button" class="sg-btn sg-btn-ghost sg-btn-md">Ghost</button>
+          <button type="button" class="sg-btn sg-btn-danger sg-btn-md">Danger</button>
+        </div>
+
+        <h3 style="font-size: var(--text-lg); font-weight: var(--font-semibold); margin: 0 0 var(--space-4); color: var(--color-neutral-800);">Formaten</h3>
+        <div class="sg-btn-group">
+          <button type="button" class="sg-btn sg-btn-primary sg-btn-sm">Klein</button>
+          <button type="button" class="sg-btn sg-btn-primary sg-btn-md">Normaal</button>
+          <button type="button" class="sg-btn sg-btn-primary sg-btn-lg">Groot</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="sg-section" id="cards">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Cards</h2>
+        <p class="sg-section-desc">Content cards met titel, tekst en actie. Grid past zich aan op breakpoints.</p>
+
+        <div class="sg-cards-grid">
+          <article class="sg-card">
+            <div class="sg-card-body">
+              <h3 class="sg-card-title">Vlootoverzicht</h3>
+              <p class="sg-card-text">Bekijk alle LEV’s in één dashboard: status, locatie en laadniveau.</p>
+              <a href="#" class="sg-card-action">Bekijk dashboard →</a>
+            </div>
+          </article>
+          <article class="sg-card">
+            <div class="sg-card-body">
+              <h3 class="sg-card-title">Laadbeheer</h3>
+              <p class="sg-card-text">Plan laadsessies en houd batterijgezondheid in de gaten.</p>
+              <a href="#" class="sg-card-action">Naar laadbeheer →</a>
+            </div>
+          </article>
+          <article class="sg-card">
+            <div class="sg-card-body">
+              <h3 class="sg-card-title">Rapportages</h3>
+              <p class="sg-card-text">Inzichten over gebruik, onderhoud en kosten per voertuig.</p>
+              <a href="#" class="sg-card-action">Rapporten openen →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms -->
+    <section class="sg-section" id="forms">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Forms</h2>
+        <p class="sg-section-desc">Inputs, textarea, select en checkbox. Focus states gebruiken de primaire kleur.</p>
+
+        <form class="sg-form-row" style="max-width: 560px;">
+          <div class="sg-form-group" style="flex: 1 1 240px;">
+            <label class="sg-label" for="sg-name">Naam</label>
+            <input type="text" id="sg-name" class="sg-input" placeholder="Bijv. Jan Jansen" />
+          </div>
+          <div class="sg-form-group" style="flex: 1 1 240px;">
+            <label class="sg-label" for="sg-email">E-mail</label>
+            <input type="email" id="sg-email" class="sg-input" placeholder="jan@bedrijf.nl" />
+          </div>
+          <div class="sg-form-group" style="flex: 1 1 100%;">
+            <label class="sg-label" for="sg-role">Rol</label>
+            <select id="sg-role" class="sg-select">
+              <option value="">Kies een rol</option>
+              <option value="admin">Beheerder</option>
+              <option value="fleet">Vlootbeheerder</option>
+              <option value="viewer">Alleen bekijken</option>
+            </select>
+          </div>
+          <div class="sg-form-group" style="flex: 1 1 100%;">
+            <label class="sg-label" for="sg-notes">Opmerkingen</label>
+            <textarea id="sg-notes" class="sg-textarea" placeholder="Optioneel"></textarea>
+            <p class="sg-help">Maximaal 500 tekens.</p>
+          </div>
+          <div class="sg-form-group" style="flex: 1 1 100%;">
+            <label class="sg-checkbox-wrap">
+              <input type="checkbox" class="sg-checkbox" id="sg-news" />
+              <span>Ik wil updates over FleetCare Connect ontvangen</span>
+            </label>
+          </div>
+          <div class="sg-form-group" style="flex: 1 1 100%;">
+            <label class="sg-label" for="sg-error">Input met fout</label>
+            <input type="text" id="sg-error" class="sg-input sg-input-error" value="Ongeldige waarde" />
+            <p class="sg-help sg-help-error">Dit veld is verplicht.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Bento grid -->
+    <section class="sg-section" id="bento">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Bento grid</h2>
+        <p class="sg-section-desc">Responsive bento-layout: op mobiel één kolom, op sm+ een grid met verschillende celgroottes.</p>
+
+        <div class="sg-bento">
+          <div class="sg-bento-item sg-bento-item-1">
+            <h3 class="sg-bento-title">FleetCare Connect</h3>
+            <p class="sg-bento-desc">Eén platform voor al je light electric vehicles. Beheer, laad en analyseer.</p>
+          </div>
+          <div class="sg-bento-item sg-bento-item-2">
+            <h3 class="sg-bento-title">Live status</h3>
+            <p class="sg-bento-desc">Realtime overzicht van alle voertuigen.</p>
+          </div>
+          <div class="sg-bento-item sg-bento-item-3">
+            <h3 class="sg-bento-title">Onderhoud</h3>
+            <p class="sg-bento-desc">Planning en historie.</p>
+          </div>
+          <div class="sg-bento-item sg-bento-item-4">
+            <h3 class="sg-bento-title">Rapporten</h3>
+            <p class="sg-bento-desc">Export & inzichten.</p>
+          </div>
+          <div class="sg-bento-item sg-bento-item-5">
+            <h3 class="sg-bento-title">Integraties</h3>
+            <p class="sg-bento-desc">Koppel met je bestaande software en laadinfra.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Breakpoints -->
+    <section class="sg-section" id="breakpoints">
+      <div class="sg-container">
+        <h2 class="sg-section-title">Responsive breakpoints</h2>
+        <p class="sg-section-desc">Gebruik in media queries. Variabelen: <code>--bp-xs</code> t/m <code>--bp-2xl</code>. In CSS: <code>@media (min-width: 640px)</code> voor sm en groter.</p>
+
+        <div class="sg-bp-grid">
+          <div class="sg-bp-item"><strong>xs</strong> — 375px — Kleine telefoons</div>
+          <div class="sg-bp-item"><strong>sm</strong> — 640px — Grote telefoons / kleine tablets</div>
+          <div class="sg-bp-item"><strong>md</strong> — 768px — Tablets</div>
+          <div class="sg-bp-item"><strong>lg</strong> — 1024px — Laptops</div>
+          <div class="sg-bp-item"><strong>xl</strong> — 1280px — Desktops</div>
+          <div class="sg-bp-item"><strong>2xl</strong> — 1536px — Grote schermen</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="padding: var(--space-12) var(--space-6); text-align: center; color: var(--color-neutral-500); font-size: var(--text-sm); border-top: 1px solid var(--color-neutral-200);">
+    <p style="margin: 0;">FleetCare Connect Stijlgids · CSS variabelen · <a href="design-tokens.json" style="color: var(--color-primary);">design-tokens.json</a> · <a href="variables.css" style="color: var(--color-primary);">variables.css</a></p>
+  </footer>
+</body>
+</html>
