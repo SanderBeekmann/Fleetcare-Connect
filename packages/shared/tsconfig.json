@@ -1,0 +1,15 @@
+{
+  "extends": "@fcc/config/tsconfig-base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "outDir": "./dist"
+  },
+  "include": [
+    "hooks/**/*.ts",
+    "hooks/**/*.tsx",
+    "types/**/*.ts",
+    "utils/**/*.ts",
+    "constants/**/*.ts",
+    "supabase/**/*.ts"
+  ]
+}

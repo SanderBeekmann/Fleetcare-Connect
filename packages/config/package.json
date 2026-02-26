@@ -1,0 +1,14 @@
+{
+  "name": "@fcc/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./tailwind-theme": "./tailwind-theme.ts",
+    "./tsconfig-base": "./tsconfig.base.json",
+    "./eslint-config": "./eslint-config.mjs",
+    "./vitest-config": "./vitest.config.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

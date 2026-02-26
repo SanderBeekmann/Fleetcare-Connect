@@ -1,0 +1,8 @@
+{
+  "extends": "@fcc/config/tsconfig-base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "outDir": "./dist"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "index.ts", "nativewind-env.d.ts"]
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "@fcc/config/tsconfig-base",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["seed.ts", "**/*.ts"]
+}

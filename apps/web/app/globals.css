@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+/* FleetCare Connect Custom Theme */
+@theme {
+  --color-primary: #074789;
+  --color-primary-light: #0A66C2;
+  --color-success: #1CB052;
+  --color-warning: #F59E0B;
+  --color-danger: #D90429;
+  --color-neutral-100: #F8FAFC;
+  --color-neutral-500: #64748B;
+  --color-neutral-900: #0F172A;
+
+  --font-family-sans: 'Montserrat', system-ui, sans-serif;
+}
+
+/* Source directive for monorepo packages */
+@source "../../packages/ui/src/**/*.tsx";
+@source "../../packages/shared/**/*.tsx";
